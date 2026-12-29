@@ -1,0 +1,2 @@
+# user: crontab line (crontab -l -u <user>)
+kathavan: 0 6 * * * /opt/legacy-api/bin/daily-report --mail ops

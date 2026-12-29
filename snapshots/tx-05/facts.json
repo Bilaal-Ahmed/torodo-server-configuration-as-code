@@ -1,0 +1,22 @@
+{
+  "hostname": "tx-05",
+  "collected_at": "2026-12-09T05:30:35Z",
+  "os": {
+    "name": "Ubuntu",
+    "version": "22.04.5 LTS",
+    "codename": "jammy"
+  },
+  "kernel": "5.15.0-126-generic",
+  "cpu_count": 8,
+  "memory_gb": 16,
+  "disk_root_gb": 200,
+  "private_ip": "10.20.2.25",
+  "cloud_tags": {
+    "role": "transcoder",
+    "env": "production",
+    "team": "platform"
+  },
+  "timezone": "Asia/Kolkata",
+  "uptime_days": 36,
+  "clock_offset_ms": 1
+}

@@ -1,0 +1,22 @@
+{
+  "hostname": "legacy-01",
+  "collected_at": "2026-12-09T05:30:50Z",
+  "os": {
+    "name": "Ubuntu",
+    "version": "20.04.6 LTS",
+    "codename": "focal"
+  },
+  "kernel": "5.4.0-200-generic",
+  "cpu_count": 2,
+  "memory_gb": 4,
+  "disk_root_gb": 80,
+  "private_ip": "10.20.9.91",
+  "cloud_tags": {
+    "role": "api",
+    "env": "production",
+    "team": "platform"
+  },
+  "timezone": "Asia/Kolkata",
+  "uptime_days": 402,
+  "clock_offset_ms": 0
+}

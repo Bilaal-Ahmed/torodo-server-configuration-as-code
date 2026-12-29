@@ -1,0 +1,5 @@
+chrony stopped
+cron running
+rsyslog running
+ssh running
+unattended-upgrades running

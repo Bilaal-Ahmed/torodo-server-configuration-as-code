@@ -1,0 +1,2 @@
+# proto local_address process (ss -ltnp)
+tcp 0.0.0.0:22 sshd

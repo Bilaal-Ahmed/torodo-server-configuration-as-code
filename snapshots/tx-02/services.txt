@@ -1,0 +1,7 @@
+chrony running
+cron running
+prometheus-node-exporter running
+rsyslog running
+ssh running
+transcoder running
+unattended-upgrades running

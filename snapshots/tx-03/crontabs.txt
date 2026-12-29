@@ -1,0 +1,2 @@
+# user: crontab line (crontab -l -u <user>)
+kathavan: 17 3 * * * /opt/transcoder/bin/clean-tmp --older-than 6h

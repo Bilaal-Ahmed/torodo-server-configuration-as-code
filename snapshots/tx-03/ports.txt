@@ -1,0 +1,3 @@
+# proto local_address process (ss -ltnp)
+tcp 0.0.0.0:22 sshd
+tcp 0.0.0.0:9100 node_exporter

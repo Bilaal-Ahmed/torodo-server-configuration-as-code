@@ -1,0 +1,12 @@
+[Unit]
+Description=legacy v1 API
+After=network.target
+
+[Service]
+User=kathavan
+EnvironmentFile=/etc/kathavan/app.env
+ExecStart=/opt/legacy-api/bin/serve --port 7000
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,47 @@
+{
+  "_note": "Put every host in the right groups. Order matters: later groups override earlier ones.",
+  "hosts": {
+    "api-01": [
+      "all"
+    ],
+    "api-02": [
+      "all"
+    ],
+    "api-03": [
+      "all"
+    ],
+    "api-04": [
+      "all"
+    ],
+    "tx-01": [
+      "all"
+    ],
+    "tx-02": [
+      "all"
+    ],
+    "tx-03": [
+      "all"
+    ],
+    "tx-04": [
+      "all"
+    ],
+    "tx-05": [
+      "all"
+    ],
+    "web-01": [
+      "all"
+    ],
+    "web-02": [
+      "all"
+    ],
+    "feed-01": [
+      "all"
+    ],
+    "bastion-01": [
+      "all"
+    ],
+    "legacy-01": [
+      "all"
+    ]
+  }
+}

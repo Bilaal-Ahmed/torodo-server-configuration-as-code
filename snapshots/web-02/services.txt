@@ -1,0 +1,8 @@
+apache2 running
+chrony running
+cron running
+nginx running
+prometheus-node-exporter running
+rsyslog running
+ssh running
+unattended-upgrades running

@@ -1,0 +1,6 @@
+# proto local_address process (ss -ltnp)
+tcp 0.0.0.0:22 sshd
+tcp 0.0.0.0:23 inetd
+tcp 0.0.0.0:80 nginx
+tcp 127.0.0.1:7000 legacy-api
+tcp 0.0.0.0:9100 node_exporter
